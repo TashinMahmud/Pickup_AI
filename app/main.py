@@ -42,6 +42,8 @@ async def health_check():
     """
     from app.core.config import get_settings
 
+import utils.transport
+import utils.session
     settings = get_settings()
     db_ok = check_db_connection()
     return {
